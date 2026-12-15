@@ -237,6 +237,118 @@ footer {
     letter-spacing: -1px;
   }
 }
+  
+/* ===== GRILLE DIPLOMES ET CERTIFICATIONS ===== */
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 30px 0 55px;
+}
+
+.certification-square {
+  min-width: 0;
+  min-height: 245px;
+  padding: 22px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+
+  background: linear-gradient(145deg, #102438, #0a1726);
+  border: 1px solid rgba(25,211,189,.20);
+  border-radius: 14px;
+
+  transition: transform .3s ease,
+              border-color .3s ease,
+              box-shadow .3s ease;
+}
+
+.certification-square:hover {
+  transform: translateY(-6px);
+  border-color: #19d3bd;
+  box-shadow: 0 12px 30px rgba(25,211,189,.13);
+}
+
+.cert-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  background: rgba(25,211,189,.10);
+  border: 1px solid rgba(25,211,189,.25);
+  border-radius: 12px;
+}
+
+.certification-square h3 {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 12px 0 5px;
+}
+
+.certification-square p {
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+
+.cert-year {
+  color: #19d3bd;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.cert-document {
+  display: inline-block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 8px;
+  background: rgba(25,211,189,.10);
+  color: #19d3bd;
+  border: 1px solid #19d3bd;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: .3s ease;
+}
+
+.cert-document:hover {
+  background: #19d3bd;
+  color: #07111f;
+}
+
+/* TABLETTE */
+
+@media (max-width: 900px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .certification-square {
+    min-height: 225px;
+    padding: 15px 10px;
+  }
+
+  .certification-square h3 {
+    font-size: 14px;
+  }
+}
+
   </style>
 </head>
 
