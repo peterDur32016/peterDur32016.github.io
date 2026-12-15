@@ -1,0 +1,642 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel de Peter Dur, spécialiste en sécurité informatique et cybersécurité.">
+  <title>Peter Dur | Cybersecurity Analyst</title>
+
+  <style>
+    :root {
+      --bg: #07111f;
+      --panel: #0d1b2b;
+      --text: #eaf2f8;
+      --muted: #9aafc1;
+      --accent: #19d3bd;
+      --border: #20364a;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: rgba(7,17,31,.96);
+      z-index: 10;
+    }
+
+    nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo { font-size: 23px; font-weight: bold; }
+    .logo span, .accent { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .hero {
+      min-height: 540px;
+      display: flex;
+      align-items: center;
+      padding: 85px 0;
+    }
+
+    .tag {
+      color: var(--accent);
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.12;
+      margin: 20px 0;
+    }
+
+    h2 { font-size: 32px; margin-bottom: 18px; }
+
+    .hero p, .section-intro {
+      color: var(--muted);
+      max-width: 700px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #06131d;
+    }
+
+    section { padding: 75px 0; }
+
+    .section-title { margin-bottom: 35px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 25px;
+      border-radius: 10px;
+    }
+
+    .card h3 { margin-bottom: 12px; color: var(--accent); }
+    .card p, .card li { color: var(--muted); font-size: 14px; }
+    .card ul { padding-left: 18px; }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .skill {
+      border: 1px solid var(--border);
+      background: var(--panel);
+      padding: 9px 16px;
+      border-radius: 5px;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .contact {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 35px;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    @media(max-width: 650px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 15px 0; }
+      .nav-links { gap: 12px; }
+      .hero { min-height: auto; padding: 65px 0; }
+      section { padding: 55px 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a class="logo" href="#home">PETER<span> DUR.</span></a>
+    <div class="nav-links">
+      <a href="#home">Accueil</a>
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero container" id="home">
+  <div>
+    <div class="tag">Cybersecurity | Network Security | IT</div>
+
+    <h1>Bonjour, je suis<br>
+      <span class="accent">Peter Dur Iliomo.</span>
+    </h1>
+
+    <h2>Cybersecurity Analyst</h2>
+
+    <p>
+      Titulaire d'un Master en Réseaux et Cybersécurité
+      à l'Université de Kinshasa. Passionné par la sécurité
+      informatique, la défense des infrastructures et
+      la détection des menaces numériques.
+    </p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn primary">Découvrir mes projets</a>
+      <a href="#contact" class="btn">Me contacter</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Présentation</div>
+      <h2>À propos de moi</h2>
+    </div>
+
+    <p class="section-intro">
+      Spécialiste en sécurité informatique et réseaux,
+      je m'intéresse à la protection des systèmes d'information,
+      à l'analyse des vulnérabilités, à la supervision réseau
+      et à la réponse aux incidents de sécurité.
+      Je développe mes compétences à travers des projets
+      pratiques et des environnements de laboratoire.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-title">
+      <div class="tag">Expertise technique</div>
+      <h2>Mes compétences</h2>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Cybersécurité</h3>
+        <p>Analyse de vulnérabilités, sécurité réseau,
+        pentest en laboratoire et réponse aux incidents.</p>
+      </article>
+
+      <article class="card">
+        <h3>SOC & Supervision</h3>
+        <p>Suricata, Grafana, Prometheus, Wireshark,
+        Wazuh et ELK.</p>
+      </article>
+
+      <article class="card">
+        <h3>Réseaux & Systèmes</h3>
+        <p>Administration Linux, Windows, analyse réseau,
+        segmentation et gestion des accès.</p>
+      </article>
+
+      <article class="card">
+        <h3>Développement</h3>
+        <p>Python, Ruby, JavaScript, HTML, CSS
+        et bases de données MySQL.</p>
+      </article>
+    </div>
+
+    <div class="skills">
+      <span class="skill">Kali Linux</span>
+      <span class="skill">Nmap</span>
+      <span class="skill">Wireshark</span>
+      <span class="skill">Suricata</span>
+      <span class="skill">OpenVAS</span>
+      <span class="skill">Grafana</span>
+      <span class="skill">Prometheus</span>
+      <span class="skill">Linux</span>
+      <span class="skill">Metasploit</span>
+      <span class="skill">Ruby</span>
+    </div>
+  </div>
+</section>
+
+
+<section id="projects">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="tag">Portfolio académique & technique</div>
+      <h2>Projets & Publications</h2>
+
+      <p class="section-intro">
+        Travaux académiques et réalisations techniques
+        portant sur la cybersécurité, la protection des
+        infrastructures informatiques et le développement
+        d'applications sécurisées.
+      </p>
+    </div>
+
+    <!-- MASTER -->
+    <h3 class="accent">01. Mémoire de Master</h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>
+          Système de défense en profondeur contre
+          les mouvements latéraux
+        </h3>
+
+        <p>
+          <strong>Intitulé :</strong><br>
+          « Mise en place d’un système de défense en
+          profondeur pour la détection des mouvements
+          latéraux dans un réseau d’entreprise. »
+        </p>
+
+        <p style="margin-top:15px;">
+          <strong>Axes de recherche :</strong>
+        </p>
+
+        <ul>
+          <li>Détection des mouvements latéraux.</li>
+          <li>Analyse comportementale des activités réseau.</li>
+          <li>Corrélation des événements de sécurité.</li>
+          <li>Évaluation et scoring des risques.</li>
+          <li>Défense en profondeur et Zero Trust.</li>
+        </ul>
+
+        <div class="skills">
+          <span class="skill">Suricata</span>
+          <span class="skill">Ruby</span>
+          <span class="skill">Grafana</span>
+          <span class="skill">Prometheus</span>
+          <span class="skill">Zero Trust</span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- PROJET FINANCIER -->
+    <h3 class="accent" style="margin-top:45px;">
+      02. Projet technique en cybersécurité
+    </h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>
+          Sécurisation des transactions financières numériques
+        </h3>
+
+        <p>
+          <strong>Intitulé :</strong><br>
+          « Conception et déploiement d’une architecture
+          multicouche de cybersécurité pour la prévention
+          des fraudes et des virements non autorisés dans
+          les transactions financières numériques. »
+        </p>
+
+        <p style="margin-top:15px;">
+          <strong>Axes techniques :</strong>
+        </p>
+
+        <ul>
+          <li>Protection des transactions financières.</li>
+          <li>Authentification multifacteur (MFA).</li>
+          <li>Analyse des comportements suspects.</li>
+          <li>Surveillance des événements de sécurité.</li>
+          <li>Prévention des opérations non autorisées.</li>
+        </ul>
+
+        <div class="skills">
+          <span class="skill">MFA</span>
+          <span class="skill">Suricata</span>
+          <span class="skill">Linux</span>
+          <span class="skill">Grafana</span>
+          <span class="skill">MariaDB</span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- LICENCE -->
+    <h3 class="accent" style="margin-top:45px;">
+      03. Mémoire de Licence
+    </h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>
+          Protection des systèmes informatiques contre
+          les logiciels malveillants
+        </h3>
+
+        <p>
+          <strong>Intitulé :</strong><br>
+          « Étude des mesures de protection d’un système
+          informatique pour prévenir les menaces et
+          contrecarrer les attaques dues aux programmes
+          malveillants (cas d’EQUITY BCDC). »
+        </p>
+
+        <p style="margin-top:15px;">
+          <strong>Axes d'étude :</strong>
+        </p>
+
+        <ul>
+          <li>Étude des menaces informatiques.</li>
+          <li>Analyse des programmes malveillants.</li>
+          <li>Mesures de protection des systèmes.</li>
+          <li>Prévention des attaques informatiques.</li>
+          <li>Sécurisation des environnements informatiques.</li>
+        </ul>
+
+        <div class="skills">
+          <span class="skill">Malware</span>
+          <span class="skill">Cybersecurity</span>
+          <span class="skill">System Security</span>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- DEVELOPPEMENT -->
+    <h3 class="accent" style="margin-top:45px;">
+      04. Développement d'applications
+    </h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>
+          Application de gestion de rendez-vous médicaux
+        </h3>
+
+        <p>
+          Conception et développement du backend d'une
+          application destinée à la gestion des rendez-vous
+          médicaux.
+        </p>
+
+        <p style="margin-top:15px;">
+          <strong>Fonctionnalités et technologies :</strong>
+        </p>
+
+        <ul>
+          <li>Développement backend avec Java Spring Boot.</li>
+          <li>Authentification et sécurisation avec JWT.</li>
+          <li>Intégration d'une base de données MySQL.</li>
+          <li>Conception et création d'une API REST sécurisée.</li>
+          <li>Gestion des échanges entre applications.</li>
+        </ul>
+
+        <div class="skills">
+          <span class="skill">Java</span>
+          <span class="skill">Spring Boot</span>
+          <span class="skill">JWT</span>
+          <span class="skill">MySQL</span>
+          <span class="skill">REST API</span>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section id="certifications">
+  <div class="container">
+
+    <div class="section-title">
+      <div class="tag">Qualifications professionnelles</div>
+      <h2>Certifications & Formations</h2>
+      <p class="section-intro">
+        Un parcours de formation continue auprès d'organismes
+        internationaux dans les domaines de la cybersécurité,
+        de la défense informatique, des réseaux et des systèmes
+        d'information.
+      </p>
+    </div>
+
+    <!-- CYBERSECURITE -->
+    <h3 class="accent">01. Cybersécurité & Défense</h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Blue Team Level 1 (BTL1)</h3>
+        <p><strong>Organisme :</strong> Security Blue Team</p>
+        <p>Réponse aux incidents, détection des menaces
+        et analyse de sécurité.</p>
+        <span class="skill">2026</span>
+      </article>
+
+      <article class="card">
+        <h3>Ethical Hacker</h3>
+        <p><strong>Organisme :</strong> Cisco</p>
+        <p>Fondamentaux du hacking éthique,
+        identification et analyse des vulnérabilités.</p>
+        <span class="skill">2026</span>
+      </article>
+
+      <article class="card">
+        <h3>Analyste en cybersécurité et défense</h3>
+        <p><strong>Organisme :</strong> Cisco</p>
+        <p>Détection, analyse et défense contre
+        les cybermenaces.</p>
+        <span class="skill">2026</span>
+      </article>
+
+      <article class="card">
+        <h3>Cybersecurity Professional Certificate</h3>
+        <p><strong>Organisme :</strong> Google</p>
+        <p>Fondamentaux de la cybersécurité,
+        analyse des risques et opérations de sécurité.</p>
+        <span class="skill">2026</span>
+      </article>
+
+      <article class="card">
+        <h3>Introduction à la cybersécurité</h3>
+        <p><strong>Organisme :</strong> Cisco</p>
+        <p>Fondamentaux des menaces, des risques
+        et de la protection numérique.</p>
+        <span class="skill">2025</span>
+      </article>
+
+      <article class="card">
+        <h3>Découvrez l'univers de la cybersécurité</h3>
+        <p><strong>Organisme :</strong> KADEA</p>
+        <p>Certificat de fin de formation portant
+        sur les fondamentaux et les bonnes pratiques
+        de cybersécurité.</p>
+        <span class="skill">Formation complémentaire</span>
+      </article>
+
+    </div>
+
+    <!-- INFRASTRUCTURES -->
+    <h3 class="accent" style="margin-top:45px;">
+      02. Sécurité des infrastructures
+    </h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Introduction to Critical Infrastructure Protection</h3>
+        <p><strong>Organisme :</strong> OPSWAT</p>
+        <p>Introduction à la protection des infrastructures
+        critiques et des environnements sensibles.</p>
+        <span class="skill">2026</span>
+      </article>
+
+    </div>
+
+    <!-- IT MANAGEMENT -->
+    <h3 class="accent" style="margin-top:45px;">
+      03. Gestion des services informatiques
+    </h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>ITIL Foundation</h3>
+        <p><strong>Organisme :</strong> PeopleCert</p>
+        <p>Fondamentaux de la gestion des services
+        informatiques et des bonnes pratiques ITIL.</p>
+        <span class="skill">2026</span>
+      </article>
+
+      <article class="card">
+        <h3>Project Management</h3>
+        <p><strong>Organisme :</strong> Google</p>
+        <p>Planification, organisation, coordination
+        et gestion de projets.</p>
+        <span class="skill">2026</span>
+      </article>
+
+    </div>
+
+    <!-- SUPPORT AND IOT -->
+    <h3 class="accent" style="margin-top:45px;">
+      04. Support IT & Technologies
+    </h3>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>IT Support</h3>
+        <p><strong>Organisme :</strong> Google</p>
+        <p>Support technique, systèmes d'exploitation,
+        réseaux et résolution des incidents informatiques.</p>
+        <span class="skill">2026</span>
+      </article>
+
+      <article class="card">
+        <h3>IoT Fundamentals</h3>
+        <p><strong>Organisme :</strong> Cisco</p>
+        <p>Fondamentaux de l'Internet des objets,
+        connectivité et technologies IoT.</p>
+        <span class="skill">2025</span>
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact">
+      <div class="tag">Entrons en contact</div>
+      <h2>Construisons un environnement numérique plus sûr.</h2>
+      <p class="section-intro">
+        Vous souhaitez échanger sur la cybersécurité,
+        les réseaux ou une opportunité professionnelle ?
+        Je serai heureux de prendre contact avec vous.
+      </p>
+
+      <div class="buttons">
+        <a class="btn primary"
+           href="https://github.com/peterDur32016"
+           target="_blank" rel="noopener">
+          Mon GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Peter Dur Iliomo — Cybersecurity Analyst.
+  Tous droits réservés.
+</footer>
+
+</body>
+</html>
