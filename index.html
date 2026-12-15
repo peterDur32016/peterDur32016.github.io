@@ -348,6 +348,70 @@ footer {
     font-size: 14px;
   }
 }
+  
+/* =================================
+   CONTACT - SOCIAL MEDIA ICONS
+================================= */
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.social-links a {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(145deg, #102438, #0a1726);
+  color: #19d3bd;
+
+  border: 1px solid rgba(25, 211, 189, 0.35);
+  border-radius: 14px;
+
+  font-size: 25px;
+  text-decoration: none;
+
+  box-shadow: 0 0 12px rgba(25, 211, 189, 0.05);
+
+  transition: all 0.3s ease;
+}
+
+/* EFFET AU SURVOL */
+
+.social-links a:hover {
+  background: #19d3bd;
+  color: #07111f;
+
+  transform: translateY(-6px) scale(1.05);
+
+  box-shadow:
+    0 0 12px rgba(25, 211, 189, 0.5),
+    0 0 25px rgba(25, 211, 189, 0.2);
+
+  border-color: #19d3bd;
+}
+
+/* ADAPTATION MOBILE */
+
+@media (max-width: 600px) {
+  .social-links {
+    gap: 16px;
+  }
+
+  .social-links a {
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+  }
+}
+
 
   </style>
 </head>
@@ -956,9 +1020,11 @@ Certifié Blue Team Level 1 (BTL1), Google Cybersecurity Professional Certificat
 </section>
 
 
+
 <section id="contact">
   <div class="container">
     <div class="contact">
+
       <div class="tag">Entrons en contact</div>
 
       <h2>Construisons un environnement numérique plus sûr.</h2>
@@ -969,29 +1035,35 @@ Certifié Blue Team Level 1 (BTL1), Google Cybersecurity Professional Certificat
         Je serai heureux de prendre contact avec vous.
       </p>
 
-      <div class="buttons">
+      <div class="social-links">
 
         <!-- WhatsApp -->
-        <a class="btn primary"
-           href="https://wa.me/243994619755?text=Bonjour%20Peter%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio."
-           target="_blank" rel="noopener">
-          Me contacter sur WhatsApp
+        <a href="https://wa.me/243994619755?text=Bonjour%20Peter%2C%20je%20vous%20contacte%20depuis%20votre%20portfolio."
+           target="_blank"
+           rel="noopener"
+           aria-label="WhatsApp"
+           title="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
         </a>
 
         <!-- Email -->
-        <a class="btn"
-           href="mailto:peterdur97@email.com?subject=Contact%20professionnel">
-          M'envoyer un e-mail
+        <a href="mailto:peterdur97@email.com?subject=Contact%20professionnel"
+           aria-label="Email"
+           title="E-mail">
+          <i class="fas fa-envelope"></i>
         </a>
 
         <!-- LinkedIn -->
-        <a class="btn"
-           href="https://www.linkedin.com/in/www.linkedin.com/in/peter-iliomo-545289331/"
-           target="_blank" rel="noopener">
-          Mon profil LinkedIn
+        <a href="https://www.linkedin.com/in/peter-iliomo-545289331/"
+           target="_blank"
+           rel="noopener"
+           aria-label="LinkedIn"
+           title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
         </a>
 
       </div>
+
     </div>
   </div>
 </section>
@@ -999,7 +1071,7 @@ Certifié Blue Team Level 1 (BTL1), Google Cybersecurity Professional Certificat
 </main>
 
 <footer>
-  © 2026 Peter Dur Iliomo — Cybersecurity Analyst.
+  © 2026 Peter Dur Iliomo — Analyste SOC Junior.
   Tous droits réservés.
 </footer>
 
